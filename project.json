@@ -1,0 +1,17 @@
+{
+  "number": 553,
+  "name": "subscription-churn-analyzer",
+  "title": "Subscription Churn Analyzer",
+  "niche": "subscription retention intervention planning",
+  "target_user": "SaaS analysts",
+  "primary_skill": "scikit-learn classification",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "compare records and explain the largest drivers for subscription retention intervention planning.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain subscription-churn addresses subscription retention intervention planning; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 56,
+  "workflow_index": 3
+}
